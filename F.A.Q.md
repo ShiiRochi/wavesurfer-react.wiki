@@ -9,3 +9,5 @@ Also, for `next@^17` you should use 'use client' to determine that this is clien
 ### How to deal with `TypeError: Failed to execute 'decodeAudioData' on 'BaseAudioContext'`?
 
 If you faced the following error, then try to set `WebAudio` via `backend` prop.
+
+More info about possible similar errors (Russian Source): https://www.articleshub.net/2023/09/ne-udalos-ispolzovat-audiocontext-dlya.html
